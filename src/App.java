@@ -1,5 +1,18 @@
+import controllers.ProjectController;
+import data.ProjectData;
+
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+
+        nuevo();
+
+    }
+
+    public static void nuevo() {
+        ProjectData niose = new ProjectData();
+        ProjectController obi = new ProjectController();
+        obi.FilterAndOrderProject(niose, 10);
+
+        System.out.println(obi);
     }
 }
